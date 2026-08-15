@@ -76,28 +76,28 @@ body.course-page {
 
 .course__lessons {
   list-style: none;
-  margin: 0;
+  margin: 0 -20px;
   padding: 0;
-  border-top: 1px solid var(--color-line);
+  border-top: 1px solid #222222;
 }
 
 .course__lessons li {
-  border-bottom: 1px solid var(--color-line);
+  border-bottom: 1px solid #222222;
 }
 
 .course__lessons a,
 .course__lessons span {
   display: block;
-  padding: 18px 0;
+  padding: 18px 20px;
   font-size: 0.9375rem;
 }
 
 .course__lessons a {
-  transition: opacity 0.2s ease;
+  transition: background-color 0.2s ease;
 }
 
 .course__lessons a:hover {
-  opacity: 0.6;
+  background-color: rgba(0, 0, 0, 0.05);
 }
 
 .course__lessons span {
@@ -131,7 +131,7 @@ body.course-page {
 }
 
 .course__info-card {
-  border: 1px solid var(--color-line);
+  border: 1px solid #222222;
   border-radius: 8px;
   padding: 20px;
 }
@@ -144,7 +144,7 @@ body.course-page {
 
 .course__info-divider {
   height: 1px;
-  background: var(--color-line);
+  background: #222222;
   margin: 0 0 16px;
 }
 
@@ -166,6 +166,79 @@ body.course-page {
 
 .course__info-row a:hover {
   opacity: 0.7;
+}
+
+.course__secondary-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 14px 24px;
+  background: #191919;
+  color: #fff;
+  font-size: 0.9375rem;
+  font-weight: 500;
+  border-radius: 8px;
+  text-align: center;
+  transition: opacity 0.2s ease;
+}
+
+.course__secondary-btn:hover {
+  opacity: 0.85;
+}
+
+.course__aside-label {
+  text-align: center;
+  font-size: 0.875rem;
+  color: var(--color-muted);
+  margin: 4px 0 0;
+}
+
+.course__aside-label a {
+  color: var(--color-text);
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+.course__aside-label a:hover {
+  opacity: 0.7;
+}
+
+.course__video {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  background: #000;
+}
+
+.course__video iframe {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+
+.course__lesson-content p {
+  color: var(--color-muted);
+  max-width: 640px;
+  margin: 0 0 20px;
+}
+
+.course__lesson-content p a {
+  color: var(--color-text);
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+.course__lesson-content p a:hover {
+  opacity: 0.7;
+}
+
+.course__lesson-content h3 {
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--color-text);
+  margin: 28px 0 10px;
 }
 
 @media (max-width: 720px) {

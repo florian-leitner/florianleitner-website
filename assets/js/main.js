@@ -49,3 +49,13 @@ lightbox.addEventListener("click", (e) => {
 document.addEventListener("keydown", (e) => {
   if (e.key === "Escape") closeLightbox();
 });
+
+document.querySelectorAll(".portfolio__item img").forEach((img, i) => {
+  img.style.transitionDelay = `${Math.min(i * 60, 360)}ms`;
+  const markLoaded = () => img.classList.add("is-loaded");
+  if (img.complete) {
+    requestAnimationFrame(markLoaded);
+  } else {
+    img.addEventListener("load", markLoaded, { once: true });
+  }
+});

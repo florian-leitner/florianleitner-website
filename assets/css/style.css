@@ -39,24 +39,6 @@ img {
   --max-width: 1200px;
 }
 
-/* ---------- Top banner ---------- */
-.top-banner {
-  background: #ececea;
-  color: var(--color-text);
-  text-align: right;
-  padding: 20px var(--gutter);
-}
-
-.top-banner__link {
-  font-size: 0.8125rem;
-  letter-spacing: 0.01em;
-  border-bottom: 1px solid var(--color-text);
-}
-
-.top-banner__link:hover {
-  opacity: 0.7;
-}
-
 /* ---------- Hero ---------- */
 .hero {
   padding: clamp(56px, 12vh, 120px) var(--gutter) clamp(60px, 12vh, 120px);
@@ -129,28 +111,26 @@ img {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  width: 28px;
-  height: 28px;
   flex: 0 0 auto;
-  background: var(--color-text);
-  color: var(--color-bg);
+  background: none;
+  color: var(--color-text);
   border: none;
-  border-radius: 7px;
+  padding: 0;
   cursor: pointer;
   transition: opacity 0.2s ease;
 }
 
 .hero__copy-btn:hover {
-  opacity: 0.8;
+  opacity: 0.6;
 }
 
 .hero__copy-btn svg {
-  width: 14px;
-  height: 14px;
+  width: 16px;
+  height: 16px;
 }
 
 .hero__copy-btn.is-copied {
-  background: #3a7d54;
+  color: #3a7d54;
 }
 
 /* ---------- Portfolio ---------- */
@@ -199,6 +179,12 @@ img {
   display: block;
   width: 100%;
   height: auto;
+  opacity: 0;
+  transition: opacity 0.5s ease;
+}
+
+.portfolio__item img.is-loaded {
+  opacity: 1;
 }
 
 /* ---------- Lightbox ---------- */

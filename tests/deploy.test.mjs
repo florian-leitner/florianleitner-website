@@ -10,6 +10,8 @@ test("Cloudflare weiß auch bei Vorschauen, was ausgeliefert wird", () => {
   const config = JSON.parse(read("wrangler.jsonc"));
   assert.equal(config.name, "florianleitner-website");
   assert.equal(config.assets.directory, ".");
+  // Ohne diesen Block bricht der Vorschau-Build ab, leer reicht.
+  assert.deepEqual(config.previews, {});
 });
 
 test("Tests und interne Dateien werden nicht veröffentlicht", () => {

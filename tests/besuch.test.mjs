@@ -44,6 +44,8 @@ test("meldet den Aufruf an Studio, mit Anmeldung und ohne auf eine Antwort zu wa
 test("nennt von der vorigen Seite nur die Website, nicht die genaue Adresse", () => {
   const { sent } = visit({ referrer: "https://www.google.com/search?q=geheim" });
   assert.equal(sent[0].body.von, "https://www.google.com");
+  // So melden sich Android-Apps.
+  assert.equal(visit({ referrer: "android-app://com.google.android.googlequicksearchbox/x" }).sent[0].body.von, "android-app://com.google.android.googlequicksearchbox");
 });
 
 test("meldet Klicks auf die E-Mail-Adresse und auf den Kopieren-Knopf", () => {

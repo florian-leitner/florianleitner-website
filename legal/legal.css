@@ -35,7 +35,8 @@
   margin-bottom: 6px;
 }
 
-.legal p {
+.legal p,
+.legal li {
   color: var(--color-muted);
 }
 
